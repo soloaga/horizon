@@ -1,0 +1,21 @@
+Copyright (c) 2026 Luciano Soloaga. All rights reserved.
+
+The source code, documentation and images in this repository are published so they can be read
+and studied. Except as permitted below, no licence is granted to copy, modify, distribute or use
+them, in whole or in part, without written permission from the copyright holder.
+
+Permitted, for personal and non-commercial purposes only:
+
+1. Downloading the images in works/ and in the releases of this repository, and using them on
+   your own devices.
+2. Building and running the source code to study how it works, and keeping the images it makes
+   for the same personal use.
+
+Not permitted without written permission: redistributing the code or the images, publishing
+modified versions of them, or any commercial use.
+
+The star catalogue in data/ is derived from the Hipparcos catalogue (ESA 1997), retrieved through
+VizieR (CDS, Strasbourg), and remains under the terms of its source.
+
+The letter outlines in .github/readme/type/glyphs.txt are derived from Instrument Serif and Host
+Grotesk and remain under the SIL Open Font License 1.1. See .github/readme/type/OFL.txt.

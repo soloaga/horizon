@@ -1,0 +1,21 @@
+[package]
+name = "horizon"
+version = "0.1.0"
+edition = "2024"
+description = "black holes, one light ray at a time: Kerr geodesics, a Page-Thorne disk and a real sky"
+license-file = "LICENSE"
+publish = false
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+
+[profile.dev]
+opt-level = 2
+
