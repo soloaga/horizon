@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "if you refer to horizon or its images, please cite it like this."
+title: "horizon: black holes, one light ray at a time"
+type: software
+authors:
+  - family-names: Soloaga
+    given-names: Luciano
+version: 0.1.0
+repository-code: "https://github.com/soloaga/horizon"
+keywords:
+  - black hole
+  - Kerr metric
+  - ray tracing
+  - general relativity
+  - rust
+abstract: >-
+  a renderer for spinning black holes, written from scratch in Rust. each pixel follows a ray of
+  light backwards along an exact Kerr geodesic, through a Page-Thorne accretion disk, to the 117,955
+  stars of the Hipparcos catalogue.
