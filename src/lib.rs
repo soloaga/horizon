@@ -7,4 +7,5 @@ pub mod kerr;
 pub mod noise;
 pub mod ray;
 pub mod render;
+pub mod scenes;
 pub mod sky;
