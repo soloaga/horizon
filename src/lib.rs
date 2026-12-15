@@ -5,3 +5,4 @@ pub mod gas;
 pub mod kerr;
 pub mod noise;
 pub mod ray;
+pub mod sky;
