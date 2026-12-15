@@ -29,3 +29,10 @@ test = true
 name = "gallery"
 test = true
 
+[[example]]
+name = "motion"
+test = true
+
+[[example]]
+name = "seam"
+test = true
